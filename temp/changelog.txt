@@ -1,0 +1,17 @@
+*** WooCommerce tryon-glasses Changelog ***
+
+2024-12-26 - version 1.0.4
+* Converted the virtual try-on button from appearing in the product description to a shortcode implementation.
+
+2024-12-19 - version 1.0.3
+* Updated UI for the virtual try-on button.
+* Added the Tutorial video
+
+2024-12-19 - version 1.0.2
+* Fixed virtual try button cache issue.
+
+2024-12-12 - version 1.0.1
+* Updated Woo Header.
+
+2024-09-25 - version 1.0.0
+* Initial release.

@@ -1,0 +1,26 @@
+{
+	"name": "extension/tryon-glasses",
+	"description": "WooCommerce plugin",
+	"platform": {
+		"php": "7.4.21"
+	 },
+	"autoload": {
+		"psr-4": {
+			"MyExtensionName\\": "includes/"
+		}
+	},
+	"require-dev": {
+		"automattic/jetpack-autoloader": "^2"
+	},
+	"config": {
+		"allow-plugins": {
+			"automattic/jetpack-autoloader": true
+		},
+		"platform": {
+			"php": "7.4"
+		}
+	},
+	"require": {
+		"google/protobuf": "^3.25"
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"phpVersion": "7.4",
+	"core": "WordPress/WordPress#5.9",
+	"plugins": [
+		"https://downloads.wordpress.org/plugin/woocommerce.7.0.0.zip",
+		"."
+	],
+	"config": {
+		"JETPACK_AUTOLOAD_DEV": true,
+		"WP_DEBUG": true,
+		"SCRIPT_DEBUG": true
+	},
+	"env": {
+		"tests": {
+			"port": 8889,
+			"phpVersion": "7.4",
+			"config": {
+				"WP_DEBUG": true,
+				"SCRIPT_DEBUG": true
+			}
+		}
+	}
+}

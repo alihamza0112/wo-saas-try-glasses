@@ -1,0 +1,299 @@
+<!DOCTYPE html><html><head>
+      <title>USER_README</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\IENOVO\.vscode\extensions\shd101wyy.markdown-preview-enhanced-0.8.14\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. --><script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script></head><body for="html-export">
+    
+    
+      <div class="crossnote markdown-preview  ">
+      
+<h5 id="tryon-glasses-plugin-documentation-v10">"Tryon Glasses plugin" Documentation v1.0 </h5>
+<hr>
+<h1 id="tryon-glasses-plugin">Tryon Glasses plugin </h1>
+<hr>
+<p><strong>Created:</strong> 9/18/2024<br>
+<strong>By:</strong> Virtual Try<br>
+<strong>Email:</strong> <a href="mailto:help@virtualtry.shop">help@virtualtry.shop</a></p>
+<hr>
+<p>Thank you for purchasing my plugin. If you have any questions beyond the scope of this help file, please feel free to email at <a href="mailto:help@virtualtry.shop">help@virtualtry.shop</a>. Thanks so much!</p>
+<hr>
+<h1 id="user-guide">User Guide </h1>
+<p>Welcome to the <strong>TryOn Glasses</strong> plugin! This guide will walk you through the installation, setup, and use of the plugin to enable a virtual try-on feature for glasses on your WooCommerce store.</p>
+<p>Please visit our online documentation for a detailed video walkthrough: <a href="https://www.virtualtry.shop/en/woo_docs/">Virtual Try Documentation</a>.</p>
+<hr>
+<h2 id="table-of-contents">Table of Contents </h2>
+<ol>
+<li><a href="#prerequisites">Prerequisites</a></li>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#installation">Installation</a></li>
+<li><a href="#plugin-setup">Plugin Setup</a></li>
+<li><a href="#how-to-use">How to Use</a></li>
+<li><a href="#folder-structure">Folder Structure</a></li>
+<li><a href="#faqs">FAQs</a></li>
+<li><a href="#support">Support</a></li>
+</ol>
+<hr>
+<h2 id="prerequisites">Prerequisites </h2>
+<h4 id="setting-up-your-firebase-project">Setting Up Your Firebase Project </h4>
+<p>You can also read this article to create the firebase project <a href="https://docs.appmachine.com/app-details/firebase/create-firebase-project">Article Link</a></p>
+<ol>
+<li>
+<p><strong>Access the Firebase Console</strong>:</p>
+<ul>
+<li>Open <a href="https://console.firebase.google.com/">Firebase Console</a>.</li>
+<li>Log in using your Google account.</li>
+</ul>
+</li>
+<li>
+<p><strong>Create a New Project</strong>:</p>
+<ul>
+<li>Click "Add project".</li>
+<li>Provide a project name (e.g., "My Firebase App").</li>
+<li>Disable Google Analytics if desired by toggling it off.</li>
+<li>Click "Create project".</li>
+</ul>
+</li>
+<li>
+<p><strong>Initialize Firestore</strong>:</p>
+<ul>
+<li>Navigate to "Firestore Database" in the "Build" section.<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/MfpZlAt.png" alt="Firestore Image"></li>
+<li>Click "Create database".</li>
+<li>Select a mode (Test mode or Production mode) and a location for your data.</li>
+<li>Click "Enable".</li>
+</ul>
+</li>
+<li>
+<p><strong>Set Up Firebase Storage</strong>:</p>
+<ul>
+<li>Go to "Storage" in the "Build" section and click "Get started".<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/BAG7ocj.png" alt="Storage Image"></li>
+<li>Follow the steps to configure Cloud Storage and set default rules.</li>
+<li>Click "Done".</li>
+</ul>
+</li>
+<li>
+<p><strong>Configure Your Environment</strong>:</p>
+<ul>
+<li>Click the gear icon next to <strong>Project Overview</strong>, then select <strong>Project settings</strong>.<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/odMd77z.jpeg" alt="Image"></li>
+<li>Under <strong>Your apps</strong>, find the Firebase SDK snippet.</li>
+<li>Select <strong>Config</strong> or scroll down to locate your <code>firebaseConfig</code> object.</li>
+<li>If you haven’t configured your Firebase web project yet:<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/1nUSOzT.png" alt="alt text"></li>
+<li>Register your app with a name.<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/bzQ8XCt.png" alt="alt text"></li>
+<li>After registration, you will find the <code>firebaseConfig</code> object.<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/ImnWDXg.png" alt="alt text"></li>
+<li>If your project is already registered, scroll down to find the <code>firebaseConfig</code> object.<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/0NPw7dr.png" alt="alt text"></li>
+<li>Enter the configuration details in <strong>Settings -&gt; General Settings</strong> under the <strong>Virtual TryOn Glasses</strong> tab.<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/RTPjCbW.png" alt="alt text"></li>
+</ul>
+</li>
+<li>
+<p><strong>Allow cors for Storage Bucket</strong></p>
+</li>
+</ol>
+<p>Navigate to the <a href="https://console.cloud.google.com/">Google Cloud Console</a>. Here you'll see your project name and the Terminal button for Google Cloud Storage.<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/GEeRiIw.png" alt="Google Cloud Project"></p>
+<p>After opening the terminal, click the pencil icon to launch the editor. This process might take some time, so please be patient.<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/AHD1g26.png" alt="Open Editor"></p>
+<p>Create a new file named <code>cors.json</code> by clicking the "Create File" button. Populate the file with the following content:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token punctuation">[</span>
+  <span class="token punctuation">{</span>
+    <span class="token string">"origin"</span><span class="token builtin class-name">:</span> <span class="token punctuation">[</span><span class="token string">"*"</span><span class="token punctuation">]</span>,
+    <span class="token string">"method"</span><span class="token builtin class-name">:</span> <span class="token punctuation">[</span><span class="token string">"GET"</span><span class="token punctuation">]</span>,
+    <span class="token string">"maxAgeSeconds"</span><span class="token builtin class-name">:</span> <span class="token number">3600</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">]</span>
+</code></pre><p><img referrerpolicy="no-referrer" src="https://i.imgur.com/1BRiED4.png" alt="Create CORS JSON File"></p>
+<p>Once done, reopen the Terminal and run the command <code>gsutil cors set cors.json gs://your-bucket</code>. Note that you may need to run this command twice as Google Cloud sometimes fails to authenticate and returns an "Anonymous caller" error.</p>
+<p><img referrerpolicy="no-referrer" src="https://i.imgur.com/wNFoZqE.png" alt="Set CORS Configuration"></p>
+<p>To find your bucket name, visit the <a href="https://console.firebase.google.com/">Firebase Console</a>, select your project, and navigate to Storage.</p>
+<p><img referrerpolicy="no-referrer" src="https://i.imgur.com/5B5voQ1.png" alt="Find Bucket Name"></p>
+<p>Here's the final result:<br>
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/uVuCf7I.png" alt="Final Result"></p>
+<p>Once you've completed the steps above, you can now enjoy the virtual try-on feature.</p>
+<h2 id="introduction">Introduction </h2>
+<p><strong>TryOn Glasses</strong> is a WordPress plugin designed to enhance your WooCommerce store by adding a virtual try-on feature for glasses. Your customers can now use their device's camera to see how different glasses look on them before purchasing.</p>
+<hr>
+<h2 id="features">Features </h2>
+<ul>
+<li>Virtual try-on feature for glasses directly on the product page.</li>
+<li>Compatible with WooCommerce.</li>
+<li>Easy product selection for try-on activation.</li>
+<li>Allows uploading images and 3D models of glasses.</li>
+<li>Supports mobile and desktop browsers.</li>
+</ul>
+<hr>
+<h2 id="installation">Installation </h2>
+<p>To install the <strong>TryOn Glasses</strong> plugin, follow these steps:</p>
+<ol>
+<li>
+<p><strong>Download the Plugin</strong>:</p>
+<ul>
+<li>You can download the plugin from the codecayon</li>
+</ul>
+</li>
+<li>
+<p><strong>Install via WordPress Admin</strong>:</p>
+<ul>
+<li>Go to your WordPress Admin Dashboard.</li>
+<li>Navigate to <strong>Plugins &gt; Add New</strong>.</li>
+<li>Click on <strong>Upload Plugin</strong> at the top.</li>
+<li>Choose the plugin ZIP file that you downloaded.</li>
+<li>Click <strong>Install Now</strong>.</li>
+</ul>
+</li>
+<li>
+<p><strong>Activate the Plugin</strong>:</p>
+<ul>
+<li>Once installed, click <strong>Activate Plugin</strong> to enable it on your site.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2 id="plugin-setup">Plugin Setup </h2>
+<h3 id="step-1-access-the-tryon-glasses-settings">Step 1: Access the TryOn Glasses Settings </h3>
+<p>After activating the plugin, follow these steps to configure it. Moreover, do not forget to complete the <a href="#prerequisites">Prerequisites</a>.</p>
+<ol>
+<li>Go to <strong>WordPress Admin &gt; Woocommerce -&gt; TryOn Glasses</strong>.</li>
+<li>You will see the following submenus:
+<ul>
+<li><strong>Guide for 2d</strong>: Instructions for uploading images.</li>
+<li><strong>Guide for 3d</strong>: Instructions for uploading  3D models.</li>
+<li><strong>Products</strong>: Choose products where the try-on feature will be enabled.<br>
+-<strong>Contact Us</strong>: Information to Contact us.</li>
+<li><strong>FAQ</strong>: Frequently asked questions and guidance.</li>
+</ul>
+</li>
+</ol>
+<h3 id="step-2-upload-product-images-or-3d-models">Step 2: Upload Product Images or 3D Models </h3>
+<p>To upload the images or 3D models for try-on:</p>
+<ol>
+<li>Go to <strong>Woocommerce &gt; TryOn Glasses &gt; Products</strong>.</li>
+<li>Upload high-quality images or 3D models of your glasses by following the guidelines provided in the plugin.</li>
+<li>Make sure the models or images align properly with user faces for the best experience.Please do not forget to read <strong>Woocommerce &gt; TryOn Glasses &gt; Guide for 2d</strong> and <strong>TryOn Glasses &gt; Guide for 3d</strong></li>
+</ol>
+<h3 id="step-3-product-selection">Step 3: Product Selection </h3>
+<p>To enable the virtual try-on feature for specific products:</p>
+<ol>
+<li>Navigate to <strong>Woocommerce &gt; TryOn Glasses &gt; Products</strong>.</li>
+<li>Click on the Uploaded Image or Model and Then click <strong>Update Selection</strong> Button.</li>
+<li>Click <strong>Save Changes</strong>.</li>
+</ol>
+<hr>
+<h2 id="how-to-use">How to Use </h2>
+<h3 id="on-the-product-page">On the Product Page </h3>
+<ol>
+<li>Once you have configured the plugin, visit any product page where the try-on feature is enabled.</li>
+<li>A <strong>Virtual Try On</strong> button will appear under the product image.</li>
+<li>When a customer clicks the <strong>Virtual Try On</strong> button, their camera will activate, and they can virtually try on the glasses.</li>
+<li>Customers can also switch between available images.</li>
+</ol>
+<h2 id="folder-structure">Folder Structure </h2>
+<p>Here’s a detailed overview of the folder structure for the project:</p>
+<h3 id="1-build-folder">1. <strong>Build Folder</strong> </h3>
+<ul>
+<li><strong>Description</strong>: The <code>build</code> folder contains all the compiled files that are generated from the <code>src</code> folder, including both CSS and JavaScript.</li>
+<li><strong>Contents</strong>:
+<ul>
+<li><strong>CSS Files</strong>: These are the compiled styles used for the application’s frontend interface.</li>
+<li><strong>JavaScript Files</strong>: These are optimized and minified JavaScript files responsible for the functionality and interactivity of the site. They are ready for deployment and performance-optimized.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 id="2-src-source-folder">2. <strong>Src (Source) Folder</strong> </h3>
+<ul>
+<li>
+<p><strong>Description</strong>: The <code>src</code> folder contains the core development files. These files include React components and PHP code that work together to provide the application's functionality.</p>
+</li>
+<li>
+<p><strong>Contents</strong>:</p>
+</li>
+</ul>
+<h4 id="react-components"><strong>React Components</strong> </h4>
+<ul>
+<li>The core application code, consisting of individual components that handle specific parts of the user interface and functionality.</li>
+<li><strong>index.js</strong>: The main file responsible for setting up and handling the navigation across the application’s pages.</li>
+<li><strong>main.js</strong>: This crucial file handles fetching product data and enabling the virtual try-on feature for users.</li>
+<li><strong>faq.js</strong>: Contains the FAQ section, providing users with answers to commonly asked questions.</li>
+<li><strong>firebase.js</strong>: Contains the Firebase configuration, used for integrating Firebase services such as authentication or database.</li>
+<li><strong>contacts.js</strong>: Handles the contact form and processes the email addresses submitted through the form.</li>
+<li><strong>process.js</strong>: This file is responsible for processing images for the virtual try-on functionality, ensuring that uploaded images are correctly formatted and displayed.</li>
+</ul>
+<h4 id="php-files"><strong>PHP Files</strong> </h4>
+<ul>
+<li><strong>tryon-glasses.php</strong>: The main PHP file that imports and manages various functionalities for the virtual try-on feature.</li>
+<li><strong>displayProducts.php</strong>: Sends product information from the backend to the frontend JavaScript code.</li>
+<li><strong>fetchURL.php</strong>: Retrieves and sends the site URL to save the unique domain for tracking purposes.</li>
+<li><strong>libsec.php</strong>: Contains functions to encrypt and decrypt database credentials and sensitive information.</li>
+<li><strong>settings.php</strong>: Manages the database configuration and settings required for the application.</li>
+<li><strong>setup.php</strong>: Initializes the React application within the PHP environment, ensuring that both technologies work seamlessly together.</li>
+<li><strong>verify.php</strong> and <strong>verifyLicense.php</strong>: These files contain the logic to verify the purchase code, ensuring that only licensed users can access the app.</li>
+<li><strong>virtualtryButton.php</strong>: Generates the button for the virtual try-on feature, which is displayed on the frontend, allowing users to interact with it.</li>
+</ul>
+<hr>
+<h3 id="3-images-folder">3. <strong>Images Folder</strong> </h3>
+<ul>
+<li><strong>Location</strong>: Inside the <code>src</code> folder.</li>
+<li><strong>Description</strong>: This folder holds all the images required by the frontend, such as product images and any other visual assets used across the application.</li>
+</ul>
+<hr>
+<h2 id="faqs">FAQs </h2>
+<h3 id="1-does-the-plugin-work-on-mobile-devices">1. Does the plugin work on mobile devices? </h3>
+<p>Yes, <strong>TryOn Glasses</strong> is compatible with both mobile and desktop devices, ensuring a seamless experience for all users.</p>
+<h3 id="2-can-i-upload-multiple-models-or-images-for-one-product">2. Can I upload multiple models or images for one product? </h3>
+<p>Yes, you can upload multiple images and a single 3D models for a single product. Customers will be able to toggle between these options while trying on glasses.</p>
+<h3 id="3-what-file-formats-are-supported-for-3d-models">3. What file formats are supported for 3D models? </h3>
+<p>The plugin supports <strong>GLB</strong> and <strong>GLTF</strong> file formats for 3D models.</p>
+<h3 id="4-i-dont-see-the-try-on-button-what-should-i-do">4. I don’t see the Try On button. What should I do? </h3>
+<p>Ensure that:</p>
+<ul>
+<li>You have selected the product in the <strong>Products</strong> submenu.</li>
+<li>The images or 3D models have been uploaded correctly.</li>
+<li>The plugin is activated on the product page.</li>
+</ul>
+<h3 id="5-how-do-i-get-support-if-i-encounter-an-issue">5. How do I get support if I encounter an issue? </h3>
+<p>For technical support or questions, please refer to the <a href="#support">Support</a> section below.</p>
+<hr>
+<h2 id="support">Support </h2>
+<p>If you encounter any issues or need help, please reach out to us:</p>
+<p><strong>Need Assistance or Have Questions?</strong><br>
+If you have any questions or need assistance with our products, feel free to Mail us at <a href="mailto:help@virtualtry.shop">help@virtualtry.shop</a>. Please don't forget to include your store name in your message. We're here to help!</p>
+<p><strong>Lacking the Right Visuals?</strong><br>
+If your virtual try-on experience is limited by the lack of appropriate PNG images or 3D models, don't hesitate to reach out. Our team is ready to provide personalized visuals tailored to your needs. Contact us today to request a customized quote and enhance your virtual try-on feature.</p>
+<hr>
+<p>Thank you for using <strong>TryOn Glasses</strong>! We hope this plugin enhances the shopping experience for your customers. If you enjoy using it, please leave a review.</p>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>

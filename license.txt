@@ -1,0 +1,25 @@
+# License Agreement
+
+## Third-Party Software Usage Restrictions
+
+This product may include third-party APIs, JavaScript code, or other software components. The use of these third-party resources is subject to the following restrictions:
+
+1. **No Modification or Reuse**:
+   You are **not permitted** to modify, distribute, reuse, or repurpose any third-party APIs or JavaScript code included in this product **without explicit written permission** from the respective owners or licensors of the third-party software.
+
+2. **No Reverse Engineering**:
+   You may not reverse engineer, decompile, or disassemble any third-party software or APIs included in this product.
+
+3. **Proprietary Rights**:
+   All rights related to the third-party APIs, JavaScript code, and other software components are retained by their respective owners and licensors.
+
+4. **Permission Requirement**:
+   If you wish to modify, reuse, or distribute any third-party software or code, you must seek permission from the third-party owner. Virtual Try and Ibrahim Ramzan do not grant any rights for such activities.
+
+5. **Compliance with Third-Party Licenses**:
+   All users must comply with the terms of use and licenses of any third-party software integrated into this product. The full terms of third-party licenses may be obtained from the respective owners.
+
+---
+
+For questions regarding third-party software usage or permissions, please contact the third-party software provider directly.
+
